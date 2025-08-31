@@ -1,0 +1,25 @@
+unit main
+assign clk=GCLK
+assign sort=1b'0
+assign load=1b'0
+watch ready
+watch i
+assign rst=1b'1
+nn
+assign rst=1b'0
+assign cmp_less=1b'1
+assign in1=8d'13
+assign in2=8d'8
+assign in3=8d'0
+assign in4=8d'3
+assign in5=8d'18
+assign load=1b'1
+nn
+assign load=1b'0
+assign sort=1b'1
+next 19
+print out1
+print out2
+print out3
+print out4
+print out5

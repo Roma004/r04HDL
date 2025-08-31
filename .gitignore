@@ -1,0 +1,7 @@
+.env
+.cache/
+build/
+compile_commands.json
+lib/dist
+lib/include/
+*.png
